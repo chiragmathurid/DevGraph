@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #0F1117;
+}
+
+/* subtle card hover lift */
+.MuiCard-root:hover {
+  border-color: #7C9CFF !important;
+}
